@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+
+    <style>
+            /* Import font */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    /* Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    /* Body background */
+    body {
+        min-height: 100vh;
+        background: linear-gradient(135deg, #fde7f3, #fdf1f7, #fce4ec);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Container login */
+    .login-container {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 28px 24px;
+        border-radius: 18px;
+        width: 100%;
+        max-width: 340px;
+        box-shadow: 0 15px 35px rgba(243, 143, 179, 0.35);
+        animation: fadeIn 0.8s ease;
+        text-align: center;
+    }
+
+    /* Animasi masuk */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px) scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+    }
+
+    /* Judul */
+    .login-container h2 {
+        color: #f38fb3;
+        margin-bottom: 20px;
+        font-weight: 600;
+        font-size: 22px;
+    }
+
+    /* Form */
+    #loginfrom {
+        width: 100%;
+    }
+
+    /* Input wrapper */
+    .inputfrom {
+        margin-bottom: 14px;
+    }
+
+    /* Input */
+    .inputfrom input {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid #f6c1d5;
+        outline: none;
+        font-size: 13px;
+        transition: 0.3s;
+        background: #fff;
+    }
+
+    .inputfrom input::placeholder {
+        color: #bbb;
+        text-transform: capitalize;
+    }
+
+    .inputfrom input:focus {
+        border-color: #f38fb3;
+        box-shadow: 0 0 8px rgba(243, 143, 179, 0.5);
+    }
+
+    /* Button */
+    button {
+        width: 100%;
+        background: linear-gradient(135deg, #f38fb3, #f9b5c9);
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 500;
+        transition: 0.3s;
+        box-shadow: 0 6px 14px rgba(243, 143, 179, 0.45);
+    }
+
+    button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(243, 143, 179, 0.6);
+    }
+
+    /* Responsive kecil */
+    @media (max-width: 480px) {
+        .login-container {
+            padding: 22px 18px;
+        }
+
+        .login-container h2 {
+            font-size: 20px;
+        }
+    }
+    </style>
+</head>
+<body>
+     <div class="login-container">
+        <h2>Login</h2>
+        <form id="loginfrom">
+            <div class="inputfrom">
+                <input type="text" id="username" placeholder="username" required>
+            </div>
+            <div class="inputfrom">
+                <input type="password" id="password" placeholder="password" required>
+            </div>
+            <button type="submit">masukk</button>
+
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
